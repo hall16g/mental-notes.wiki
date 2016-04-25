@@ -18,4 +18,10 @@ Robotics:
 
 ###Men and women do think differently. Lots of people think differently. We don't write off large percentages of the population because they have brown hair instead of blonde or they're different races or they're tall instead of short -- and hey, those are genetic and biological differences. Why write off women? Why not try to understand why there aren't more, and see how engineering could change -- probably for the better! -- through more and unique input from an underrepresented portion of the population?
 
-###Also keep in mind -- the generalization that "women just aren't predisposed to like engineering" can make those of us who DO love engineering feel like freaks. Do I have a more "male" brain? Am I less feminine? Or did I just happen to grow up under the right set of conditions that fostered a love and passion for science and technology? I like to think it's the latter, and that it's something I can pass on to other kids I mentor or, eventually, parent."
+###Also keep in mind -- the generalization that "women just aren't predisposed to like engineering" can make those of us who DO love engineering feel like freaks. Do I have a more "male" brain? Am I less feminine? Or did I just happen to grow up under the right set of conditions that fostered a love and passion for science and technology? I like to think it's the latter, and that it's something I can pass on to other kids I mentor or, eventually, parent.
+
+###I hate to double post, but I wanted to address one other point:
+
+###I do think it's a shame there aren't more male nurses, and I don't think that's a genetic thing either -- I think it's how society responds to it. Remember that movie "Meet the Parents" that was full of LOL YOU'RE A MALE NURSE jokes? We can laugh at that, but switch that around and imagine a movie full of LOL YOU'RE A FEMALE ENGINEER? jokes. It'd be totally un-PC and frankly, the "male nurse" version should be too.
+
+###I think until we manage to reduce -- hell, eliminate -- the glaringly obvious prejudices and social factors from the equation, it's unfair and harmful to write it off as biological predisposition."
